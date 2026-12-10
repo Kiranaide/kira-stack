@@ -6,16 +6,16 @@ Every skill in this repository follows the `skills/<skill-name>/SKILL.md` layout
 
 ## Install
 
-Install `kira-design-system` from GitHub into `.agents/skills` and link it to your configured coding agents:
+Install `kira-stack` skills from GitHub into `.agents/skills` and link it to your configured coding agents:
 
 ```bash
-	npx skills add Kiranaide/kira-stack
+npx skills add Kiranaide/kira-stack
 ```
 
 To install only `kira-design-system` into a specific project workspace:
 
 ```bash
-	npx skills add Kiranaide/kira-stack --skill kira-design-system
+npx skills add Kiranaide/kira-stack --skill kira-design-system
 ```
 
 ## Included skills
