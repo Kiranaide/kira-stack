@@ -6,7 +6,7 @@ severity: Barrier
 
 # Personality pack template
 
-Copy this structure whenever authoring a new Personality Pack in `personalities/<slug>.md` via [dx/authoring-personalities.md](../dx/authoring-personalities.md). Every field below is mandatory, zero framework or markup code is allowed, and all contrast numbers must be mathematically verified before saving.
+Copy this structure whenever authoring a new Personality Pack in `references/<slug>.md` via [authoring-personalities.md](authoring-personalities.md). Every field below is mandatory, zero framework or markup code is allowed, and all contrast numbers must be mathematically verified before saving.
 
 ## Required sections
 

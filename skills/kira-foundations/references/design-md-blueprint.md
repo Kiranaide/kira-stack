@@ -6,7 +6,7 @@ severity: Friction
 
 # Project DESIGN.md blueprint and standalone operation
 
-`kira-design-system` operates seamlessly in two modes: **zero-config standalone mode** when a project has no `DESIGN.md`, and **persisted contract mode** when a root `DESIGN.md` exists or the user asks to create one.
+`kira-foundations` (and the `kira-stack` design suite) operates seamlessly in two modes: **zero-config standalone mode** when a project has no `DESIGN.md`, and **persisted contract mode** when a root `DESIGN.md` exists or the user asks to create one.
 
 ## Mode 1: Standalone operation without `DESIGN.md`
 
@@ -37,7 +37,7 @@ When a root `DESIGN.md` exists, treat it as the project's binding personality an
 
 | Violation | Fix |
 | --- | --- |
-| Agent refuses to apply `kira-design-system` or forces file creation because no `DESIGN.md` exists | Operate directly in standalone mode using the prompt's style, existing project tokens, or `minimalism` fallback |
+| Agent refuses to apply `kira-foundations` or forces file creation because no `DESIGN.md` exists | Operate directly in standalone mode using the prompt's style, existing project tokens, or `minimalism` fallback |
 | Generated `DESIGN.md` pastes framework JSX, Tailwind config code, or raw unverified hex swatches | Keep `DESIGN.md` 100 percent code-free with semantic DTCG token tables and dual-contrast-verified OKLCH values |
 | Project `DESIGN.md` exists at repo root, yet `AGENTS.md` never mentions it | Propose adding `Before designing or changing UI, read DESIGN.md.` to `AGENTS.md` |
 | Vague rule written in `DESIGN.md` such as `Make cards feel clean and modern` | Rewrite with exact geometric, stroke, depth, and contrast numbers that a fresh agent can check mechanically |

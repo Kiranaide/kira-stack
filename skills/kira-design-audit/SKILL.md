@@ -1,14 +1,18 @@
 ---
-title: Pre-delivery cross-platform audit
-category: dx
-severity: Barrier
+name: kira-design-audit
+description: Code-free pre-delivery cross-platform UI, accessibility, token, motion, personality, and anti-slop verification checklist across Web, Desktop, and Mobile. Produces a structured Barrier vs Friction audit report and blocks handoff on zero-tolerance accessibility or contrast failures. Use before shipping or when auditing any UI design, specification, DESIGN.md, or token set.
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
-# Pre-delivery cross-platform audit
+# Kira design audit
 
 Run this verification checklist before declaring any design specification, `DESIGN.md`, token set, or built interface complete. Never claim a visual, contrast, or device check passed if you did not measure or render it; label any unrun check `Not verified` and state why.
 
-## Gate 1: Barrier blockers (Zero tolerance)
+## Gate 1: Barrier blockers (zero tolerance)
+
+Fix every `Barrier` violation before handoff:
 
 - **Dual contrast verified:** Every rendered foreground-background pair passes WCAG 2.2 AA (`4.5:1` text, `3.0:1` large text and control boundaries) **and** APCA floors (`|Lc| >= 75` body, `>= 60` secondary UI, `>= 45` display and control strokes) in **both** light and dark polarities.
 - **Modality hit targets and spacing:** Touch targets meet `44 x 44 pt` on iOS and `48 x 48 dp` on Android with `8` unit gaps; fine-pointer targets meet `28` to `32` units (`24 x 24` absolute minimum); mobile text inputs hold a `16` unit font-size floor against involuntary zoom.
@@ -23,14 +27,22 @@ Run this verification checklist before declaring any design specification, `DESI
 - **Typography and numeral discipline:** At most two font families; descending heading scale; unitless line-height (`>= 1.4` on 3+ wrapped lines); `60` to `75` character reading measure; `tabular-nums` on every dynamic figure, timer, price, and numeric column; typographic punctuation rendered cleanly; `<bdi>` / bidi isolation on mixed-direction values.
 - **Motion discipline:** `0ms` on keyboard-initiated and `100+/day` actions; zero `ease-in` entrances; exits `20` to `25` percent faster than enters; zero `scale(0)` entrances; `0.97` press scale (or personality-specific physical press mechanic); `bounce = 0` everywhere except `tactile-spatial` momentum sheets; hover gated to hover-capable fine pointers; overscroll contained inside overlays; transitions suppressed during global theme switches.
 - **State cycle completeness:** Every data-backed or interactive view specifies `Idle`, `Hovered`, `Focused-Visible`, `Pressed`, `Disabled`, `Loading` (layout-matched skeleton or calm indicator), `Empty` (orientation + next action), and `Error` (calm inline recovery instruction, zero `"Oops!"`).
-- **Anti-slop visual and copy sweep:** Zero emoji or AI sparkles in chrome; zero unrequested purple/indigo glow meshes; zero fake `01 / 02 / 03` sequence numbers; zero mandatory ALL-CAPS eyebrows; zero banned `unslop` AI vocabulary; verb-first action buttons matching outcome toasts; ON-state toggle labels; Undo over confirmation on reversible edits; Chanel "remove one unnecessary accessory" pass completed.
+- **Anti-slop visual and copy sweep:** Zero emoji or AI sparkles in chrome; zero unrequested purple/indigo glow meshes; zero fake `01 / 02 / 03` sequence numbers; zero mandatory ALL-CAPS eyebrows; zero banned AI vocabulary; verb-first action buttons matching outcome toasts; ON-state toggle labels; Undo over confirmation on reversible edits; "remove one unnecessary accessory" pass completed.
 - **Guest-in-OS respect:** Safe areas, notches, home indicators, virtual keyboard clearance, OS edge-swipe back gestures, and desktop window chrome / inactive-window states respected.
 
 ## Required audit report format
 
-When reporting a design or UI review using Kira, output a single markdown table sorted with `Barrier` items before `Friction` items:
+When reporting a design or UI review, output a single markdown table sorted with `Barrier` items before `Friction` items:
 
 | Severity | Location | Violation (Measured / Observed) | Required Fix |
 | --- | --- | --- | --- |
 | `Barrier` | Named control or screen region | Exact measured contrast, size, state, or missing contract | Concrete token, geometry, or behavioral change |
 | `Friction` | Named control or screen region | Exact personality drift, motion violation, or copy tell | Concrete token, timing, or copy rewrite |
+
+## Sibling handoffs
+
+- Escalate contrast, hierarchy, typography, or copy fixes to `kira-foundations`.
+- Escalate WCAG 2.2/3.0, focus, hit-target, or OS adaptation fixes to `kira-accessibility`.
+- Escalate motion timing or curve violations to `kira-motion`.
+- Escalate visual drift to `kira-persona` and token issues to `kira-tokens`.
+- Pair with `kira-bahasa-guide` for RASA `Hambatan` / `Gesekan` audits on Bahasa Indonesia copy.
