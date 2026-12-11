@@ -47,7 +47,7 @@ See [references/playbooks.md](references/playbooks.md) for the exact step-by-ste
 ## Companion skill catalog
 
 - `kira-foundations`: Hierarchy, base-4 spatial math, OKLCH dual contrast, typography, anti-slop rules, and `DESIGN.md` blueprint.
-- `kira-persona`: Six built-in visual personalities (`minimalism`, `brutalism`, `neobrutalism`, `typewriter`, `tactile-spatial`, `editorial-print`) plus six-axis authoring and blending.
+- `kira-persona`: Seven built-in visual personalities (`minimalism`, `brutalism`, `neobrutalism`, `typewriter`, `tactile-spatial`, `editorial-print`, `japanese-neo-swiss`) plus six-axis authoring and blending.
 - `kira-tokens`: W3C DTCG `2025.10` three-tier token schema, Context Dials (`personality`, `polarity`, `density`, `platform`), and FigCraft/Figma variable mapping.
 - `kira-motion`: Frequency gate (`0ms` for keyboard/`100+/day`), easing/spring physics, asymmetric exit timing, press scale, and Reduced Motion floor.
 - `kira-accessibility`: WCAG 2.2 AA + WCAG 3.0 outcomes, four OS preference adaptations, and Web/Desktop/Mobile ergonomics.

@@ -4,6 +4,10 @@ All notable changes to `kira-stack` appear in this file.
 
 ## 1.0.0 - 2026-12-11
 
+### Added
+
+- **Added `japanese-neo-swiss` Personality Pack** to `kira-persona`: fuses Josef Müller-Brockmann's Swiss International Typographic grid with contemporary Tokyo editorial *Ma* / *Fukinsei* spatial tension, sharp `0px` hairline bands, one subject-sampled signature accent (dual-contrast-verified Sky Cerulean and Vermilion Crimson presets), neo-grotesk + Japanese Gothic scale contrast, and restrained geometric editorial wayfinding.
+
 ### Modular architecture & front-door router
 
 - **Added `kira-mode` (`v1.0.0`)**: Front-door orchestrator and playbook router inspired by `poteto-mode`. Matches tasks against 8 structured playbooks, copies steps into the active task list for multi-step work, loads only required atomic skills on demand, auto-detects Bahasa Indonesia context (`kira-bahasa-guide`), and enforces pre-delivery audit gates.

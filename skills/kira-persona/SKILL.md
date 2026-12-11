@@ -1,6 +1,6 @@
 ---
 name: kira-persona
-description: Six pluggable visual and kinetic UI Personality Packs (minimalism, brutalism, neobrutalism, typewriter, tactile-spatial, editorial-print) plus a six-axis authoring and blending workflow constrained by universal accessibility and contrast invariants. Use when choosing, applying, blending, or authoring a visual aesthetic or personality pack for Web, Desktop, or Mobile interfaces.
+description: Seven pluggable visual and kinetic UI Personality Packs (minimalism, brutalism, neobrutalism, typewriter, tactile-spatial, editorial-print, japanese-neo-swiss) plus a six-axis authoring and blending workflow constrained by universal accessibility and contrast invariants. Use when choosing, applying, blending, or authoring a visual aesthetic or personality pack for Web, Desktop, or Mobile interfaces.
 license: MIT
 metadata:
   version: "1.0.0"
@@ -34,6 +34,7 @@ No personality pack or runtime blend may override these floors:
 - [references/typewriter.md](references/typewriter.md): Mechanical analog cadence — archival paper tint, carbon-ribbon ink, `1px` ledger rules, flush-left two-weight monospace or slab-serif rhythm, discrete `steps(4)` snaps.
 - [references/tactile-spatial.md](references/tactile-spatial.md): Physical momentum craft — composite spring tokens, flick-dismiss sheets, concentric squircles, translucent blur reserved strictly for floating navigation bars.
 - [references/editorial-print.md](references/editorial-print.md): Broadsheet typographic authority — high-contrast display serif scale jumps, asymmetric multi-column grids, top-ruled open modules, Tufte high data-ink tables and charts.
+- [references/japanese-neo-swiss.md](references/japanese-neo-swiss.md): Architectural grid tension and *Ma* — sharp `0px` hairline bands, `35%`–`50%` active void, asymmetric column rails, one subject-sampled signature accent, extreme neo-grotesk + JP Gothic scale contrast, and one intentional edge-bleed overlap.
 
 ## Authoring and blending
 

@@ -27,7 +27,7 @@ npx skills add Kiranaide/kira-stack --skill kira-bahasa-guide
 | --- | --- | --- | --- |
 | [kira-mode](skills/kira-mode/SKILL.md) | `1.0.0` | `2` | **Front-door router** (`poteto-mode` style) that matches tasks to 8 structured playbooks, copies steps into the task list, loads only required atomic skills on demand, auto-detects Bahasa Indonesia context, and enforces pre-delivery gates |
 | [kira-foundations](skills/kira-foundations/SKILL.md) | `1.0.0` | `6` | Universal visual & structural invariants: attention hierarchy, base-4 spatial math, concentric radii, OKLCH dual WCAG 2.2 AA + APCA `Lc` contrast gates, typography/`tabular-nums`, anti-slop rules, and optional root `DESIGN.md` blueprint |
-| [kira-persona](skills/kira-persona/SKILL.md) | `1.0.0` | `9` | Six pluggable visual and kinetic Personality Packs (`minimalism`, `brutalism`, `neobrutalism`, `typewriter`, `tactile-spatial`, `editorial-print`) plus six-axis authoring and runtime blending |
+| [kira-persona](skills/kira-persona/SKILL.md) | `1.0.0` | `10` | Seven pluggable visual and kinetic Personality Packs (`minimalism`, `brutalism`, `neobrutalism`, `typewriter`, `tactile-spatial`, `editorial-print`, `japanese-neo-swiss`) plus six-axis authoring and runtime blending |
 | [kira-tokens](skills/kira-tokens/SKILL.md) | `1.0.0` | `4` | W3C DTCG `2025.10` three-tier token schema, orthogonal Resolver Context Dials (`personality`, `polarity`, `density`, `platform`), and FigCraft / Figma Variables mapping |
 | [kira-motion](skills/kira-motion/SKILL.md) | `1.0.0` | `1` | Frequency-gated motion physics (`0ms` for keyboard/`100+/day`), custom ease-out curves, asymmetric exits, `0.97` press scale, zero default bounce, origin-aware overlays, and Reduced Motion fallback |
 | [kira-accessibility](skills/kira-accessibility/SKILL.md) | `1.0.0` | `4` | WCAG 2.2 AA + WCAG 3.0 outcomes, deterministic OS preference adaptations (Reduced Motion, Reduced Transparency, High/Forced Contrast, `200%` text scaling), and Web/Desktop/Mobile Guest-in-OS ergonomics |
@@ -64,6 +64,7 @@ Invoke `kira-mode` as your single entry point whenever you want disciplined, mul
 | [typewriter](skills/kira-persona/references/typewriter.md) | Mechanical analog cadence | Archival paper tint, carbon-ribbon ink, `1` unit ledger rules, flush-left two-weight monospace or slab-serif rhythm, discrete `steps(4)` snaps |
 | [tactile-spatial](skills/kira-persona/references/tactile-spatial.md) | Physical momentum craft | Composite spring tokens, flick-dismiss sheets, concentric squircles, translucent blur reserved strictly for floating navigation bars |
 | [editorial-print](skills/kira-persona/references/editorial-print.md) | Broadsheet typographic authority | High-contrast display serif scale jumps, asymmetric multi-column grids, top-ruled open modules, Tufte high data-ink tables and charts |
+| [japanese-neo-swiss](skills/kira-persona/references/japanese-neo-swiss.md) | Architectural grid tension and *Ma* | Sharp `0` radius hairline bands, `35%`–`50%` active void, asymmetric rails, one subject-sampled accent, neo-grotesk + JP Gothic scale contrast, one edge-bleed break |
 
 ## Migration from monolithic `kira-design-system`
 
